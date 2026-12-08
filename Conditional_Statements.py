@@ -1,6 +1,6 @@
 #ទម្រង់ if
 # age = 18
-# if age < 20:
+# if age <= 18:
 #     print("Youth discount")
 
 
@@ -34,10 +34,10 @@
 # if age < 20:
 # print("Youth discount")
 
-
+# age=22
 # if age < 20:
 #     print("A")
-#    print("B")
+# print("B")
 
 
 # 1. បញ្ចុះតម្លៃយុវជន
@@ -53,6 +53,8 @@
 # 3. ពិនិត្យ password
 # password = input("Password: ")
 # if password != "python123":
+#     print("Wrong password")
+# else:
 #     print("Wrong password")
 
 # 4. អាហារូបករណ៍

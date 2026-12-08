@@ -87,4 +87,4 @@ elif password.isdigit():
 else:
     print("Email and password are valid")
     print("Email:", email,)
-    print("password")
+    print(password)

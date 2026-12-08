@@ -9,12 +9,12 @@
 # print(is_teacher)
 
 #Type Conversion to Boolean ការបំប្លែងប្រភេទទិន្នន័យផ្សេងៗទៅជា Boolean ដោយប្រើ bool()
-# print(bool(1))       # True
-# print(bool(0))       # False
-# print(bool("Hello")) # True
-# print(bool(""))      # False
-# print(bool(100))     # True
-# print(bool(None))    # False
+# print(bool(-1))       
+# print(bool(0))       
+# print(bool("Hello")) 
+# print(bool(""))    
+# print(bool(100))     
+# print(bool(None))    
 
 
 # a = 10
@@ -35,7 +35,8 @@
 # and៖ ពិត លុះត្រាតែទាំងពីរពិត
 # or៖ ពិត បើយ៉ាងហោចណាស់មួយពិត
 # not៖ បញ្ច្រាសតម្លៃ
-#(year % 4 == 0 and year % 100 != 0) or year % 400 == 0
+# year =1
+# num=(year % 4 == 0 and year % 100 != 0) or year % 400 == 0
 
 # 4. Identity Operator (is)
 # == ពិនិត្យថា តម្លៃដូចគ្នាឬទេ
