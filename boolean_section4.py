@@ -40,8 +40,8 @@
 # 4. Identity Operator (is)
 # == ពិនិត្យថា តម្លៃដូចគ្នាឬទេ
 # is ពិនិត្យថា ជា object តែមួយក្នុង memory ឬទេ
-a = 100
-b = 100.0
-a == b   # True
-a is b   # False
+# a = 100
+# b = 100.0
+# a == b   # True
+# a is b   # False
 
