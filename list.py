@@ -75,3 +75,43 @@
 # scores.remove(60)
 # scores.sort(reverse=True)
 # print(scores)
+
+
+
+
+
+
+#example
+fruits = ["apple", "banana", "mango"]
+print(fruits)
+print(fruits[0],fruits[2])
+fruits.append("orange")
+print(fruits)
+fruits.remove("banana")
+print(fruits)
+print(len(fruits))
+
+numbers = [5,2,9,1,7]
+max_number = max(numbers)
+print(max_number)
+min_number = min(numbers)
+print(min_number)
+total_sum_number = sum(numbers)
+print(total_sum_number)
+numbers.sort(reverse=True)
+print(numbers)
+numbers.sort()
+print(numbers)
+three_num = numbers[:3]
+three_num.sort(reverse=True)
+print(three_num)
+list_number = [1,2,3,4,5,6,7,8,9,10]
+even = [n for n in list_number if n % 2 == 0]
+print(even)
+new_list = [80,90,75,60,95]
+average = sum(new_list) / len(new_list)
+print(average)
+student = []
+for i in range(3):
+    student.append(input("enter student name : "))
+print(student)
